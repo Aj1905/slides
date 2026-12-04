@@ -491,7 +491,9 @@
 <div class="card"><h3>Language</h3><ul class="klist"><li><span class="k">Variables</span><span class="v">{ x, y, z, … }</span></li><li><span class="k">Connectives</span><span class="v">{ ¬, ∧, ∨, →, ↔ }</span></li><li><span class="k">Quantifiers</span><span class="v">{ ∀, ∃ }</span></li><li><span class="k">Equality</span><span class="v">{ = }</span></li><li><span class="k">Membership</span><span class="v">{ ∈ }</span></li><li><span class="k">Brackets</span><span class="v">{ (, ) }</span></li></ul><p class="fine">∈ is the only non-logical symbol</p></div>
 <div class="card"><h3>Axioms: ZFC</h3><ul class="klist"><li><span class="k">Extensionality</span><span class="v">same elements, same set</span></li><li><span class="k">Pairing</span><span class="v">{a, b} exists</span></li><li><span class="k">Union</span><span class="v">⋃A exists</span></li><li><span class="k">Power set</span><span class="v">𝒫(A) exists</span></li><li><span class="k">Infinity</span><span class="v">an infinite set exists</span></li><li><span class="k">Foundation</span><span class="v">no infinite descending ∈-chain</span></li><li><span class="k">Separation*</span><span class="v">{x ∈ A | φ(x)} exists</span></li><li><span class="k">Replacement*</span><span class="v">definable images of sets are sets</span></li><li><span class="k">Choice</span><span class="v">choice functions exist</span></li></ul><p class="fine">* Schema: one axiom per formula φ</p></div>
 <div class="card"><h3>Inference rules: pick one</h3><ul class="klist stack"><li><span class="k">Hilbert-style</span><span class="v">many axioms; rules are modus ponens and generalization</span></li><li><span class="k">Natural deduction</span><span class="v">intro and elimination rules for each symbol; assumptions can be opened and discharged</span></li><li><span class="k">Sequent calculus</span><span class="v">left and right rules on sequents <span class="nw">Γ ⊢ Δ</span></span></li><li class="etc"><span class="k">etc.</span></li></ul></div>
-</div></div>
+</div>
+<p class="caption">Most of the explanations of inference in this talk are based on Hilbert-style rules.</p>
+</div>
       </div>
     </section>
     <!-- 6 -->
@@ -499,7 +501,9 @@
       <div class="inner">
       <div class="chapter">Formal systems · Inference rules</div>
       <h2>Picture every formula as a node, and every inference rule as an arrow from premises to a conclusion.</h2>
-      <div class="vis"><div class="graph" data-mode="plain"></div><div class="legend"><span><i class="lg g0"></i>Formula</span><span>&rarr;&nbsp; Inference rule (from premises to conclusion)</span></div></div>
+      <div class="vis"><div class="graph" data-mode="plain"></div><div class="legend"><span><i class="lg g0"></i>Formula</span><span>&rarr;&nbsp; Inference rule (from premises to conclusion)</span></div>
+<p class="caption">These diagrams illustrate Hilbert-style inference. When a rule has multiple premises, all of them are needed to derive its conclusion.</p>
+</div>
       </div>
     </section>
     <!-- 7 -->
@@ -537,7 +541,9 @@
 <div class="pf-row" data-from="a1"><span class="ln">4</span><span class="fm">p→(p→p)</span><span class="how c-a1">Axiom 1 with φ = p, ψ = p</span></div>
 <div class="pf-row goal" data-from="mp"><span class="ln">5</span><span class="fm">p→p</span><span class="how c-mp">MP on lines 4 and 3</span></div>
 </div>
-</div></div>
+</div>
+<p class="caption">This Hilbert-style proof of p → p uses two axiom schemas and one inference rule, modus ponens.</p>
+</div>
       </div>
     </section>
     <!-- 10 -->
@@ -791,14 +797,14 @@
       "qa_ja": ""
     },
     {
-      "en": "As a representative example of a formal system, ordinary present-day mathematics seen from this point of view looks like this. For the language, we take first-order predicate logic and add the membership symbol ∈. For the axioms, we adopt ZFC, Zermelo-Fraenkel set theory with the axiom of choice. For the inference rules, we fix one standard calculus: a Hilbert-style system, natural deduction, or sequent calculus. Whichever of the three we choose, the provable theorems are the same; only the shape and length of the proofs change.",
-      "ja": "形式体系の代表的な例として、この視点で現在の一般的な数学を眺めるとこのようになります。言語には、一階述語論理に所属記号 ∈ を一つ加えたものをとります。公理系には、選択公理付きのツェルメロ＝フレンケル集合論、ZFC を採用します。推論規則には、ヒルベルト流、自然演繹、シーケント計算のどれか標準的なものを一つ決めます。三つの推論体系のどれを選んでも証明できる定理は変わらず、変わるのは証明の形と長さだけです。",
+      "en": "As a representative example of a formal system, ordinary present-day mathematics seen from this point of view looks like this. For the language, we take first-order predicate logic and add the membership symbol ∈. For the axioms, we adopt ZFC, Zermelo-Fraenkel set theory with the axiom of choice. For the inference rules, we fix one standard calculus: a Hilbert-style system, natural deduction, or sequent calculus. Whichever of the three we choose, the provable theorems are the same; only the shape and length of the proofs change. Most of the explanations of inference in this talk are based on Hilbert-style rules.",
+      "ja": "形式体系の代表的な例として、この視点で現在の一般的な数学を眺めるとこのようになります。言語には、一階述語論理に所属記号 ∈ を一つ加えたものをとります。公理系には、選択公理付きのツェルメロ＝フレンケル集合論、ZFC を採用します。推論規則には、ヒルベルト流、自然演繹、シーケント計算のどれか標準的なものを一つ決めます。三つの推論体系のどれを選んでも証明できる定理は変わらず、変わるのは証明の形と長さだけです。この発表での推論の説明の多くは、ヒルベルト流の推論規則に基づいています。",
       "qa_en": "",
       "qa_ja": ""
     },
     {
-      "en": "Here is a picture I find helpful. Draw every formula as a node. Whenever an inference rule lets you go from some formulas to another, draw arrows from those premises to the conclusion. Some inference rules need two premises, and then two arrows run into the conclusion. The real graph is infinite, since there are infinitely many formulas, but a small piece is enough to see the idea.",
-      "ja": "ここで、分かりやすいと思う見方を紹介します。すべての論理式をノードとして描きます。推論規則によってある式たちから別の式へ進めるとき、前提から結論へ矢印を引きます。前提が二つ必要な推論規則も存在し、結論には二本の矢印が伸びます。論理式は無限にあるので本当のグラフは無限ですが、考え方を見るには一部分で十分です。",
+      "en": "Here is a picture I find helpful for illustrating Hilbert-style inference. Draw every formula as a node. Whenever an inference rule lets you go from some formulas to another, draw arrows from those premises to the conclusion. Some inference rules need two premises, and then two arrows run into the conclusion. The real graph is infinite, since there are infinitely many formulas, but a small piece is enough to see the idea.",
+      "ja": "ここでは、ヒルベルト流の推論を図で説明します。すべての論理式をノードとして描きます。推論規則によってある式たちから別の式へ進めるとき、前提から結論へ矢印を引きます。前提が二つ必要な推論規則も存在し、結論には二本の矢印が伸びます。論理式は無限にあるので本当のグラフは無限ですが、考え方を見るには一部分で十分です。",
       "qa_en": "",
       "qa_ja": ""
     },
@@ -815,8 +821,8 @@
       "qa_ja": ""
     },
     {
-      "en": "This is an example of a proof that shows P implies P. It uses nothing but the two axioms on the left and one inference rule, called modus ponens.",
-      "ja": "上記は P ならば P を示す証明の例です。左側にある2つの公理と、モーダス・ポネンスと呼ばれる推論規則のみで示しています。",
+      "en": "This is a Hilbert-style proof of p → p. It uses instances of the two axiom schemas on the left and one inference rule, modus ponens.",
+      "ja": "これは、p → p を示すヒルベルト流の証明です。左側の2つの公理図式に代入して得られる公理と、推論規則であるモーダス・ポネンスを使っています。",
       "qa_en": "",
       "qa_ja": ""
     },
