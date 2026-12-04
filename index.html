@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slides</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f8f6f1;
+    --bg-card: #ffffff;
+    --fg: #1c1c1e;
+    --fg-dim: #6b6b70;
+    --accent: #0d5b5b;
+    --border: #e3dfd6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Hiragino Sans",
+                 "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP",
+                 "Segoe UI", system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 72px 24px; }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 32px; }
+  ul { list-style: none; display: grid; gap: 12px; }
+  a.card {
+    display: block;
+    padding: 20px 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: inherit;
+    text-decoration: none;
+    transition: border-color .15s;
+  }
+  a.card:hover, a.card:focus-visible { border-color: var(--accent); }
+  .title { font-size: 18px; font-weight: 600; color: var(--accent); }
+  .meta { font-size: 14px; color: var(--fg-dim); margin-top: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Slides</h1>
+  <ul>
+    <!-- 新しいスライドはここに追加 -->
+    <li>
+      <a class="card" href="mathematical-world-model/">
+        <div class="title">Mathematical World Model</div>
+        <div class="meta">2026-12</div>
+      </a>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
